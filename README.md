@@ -146,6 +146,17 @@ Computer Science and Engineering Student
 
 GitHub: [ramyavenkateshvn-sketch](https://github.com/ramyavenkateshvn-sketch)
 
+## Screenshots
+
+### Login Page
+![DayFlow Login](screenshots/login.png)
+
+### Dashboard
+![DayFlow Dashboard](screenshots/dashboard.png)
+
+### Task Management
+![Task Management](screenshots/task-management.png)
+
 ---
 
 *DayFlow – Plan your day. Focus on your goals. Flow towards succe
