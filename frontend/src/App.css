@@ -1,0 +1,194 @@
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background: #f4f5fb;
+  color: #252545;
+}
+
+.app {
+  max-width: 1200px;
+  margin: auto;
+  padding: 35px;
+}
+
+header {
+  background: linear-gradient(120deg, #6758e8, #a36cf0);
+  color: white;
+  padding: 35px;
+  border-radius: 20px;
+  margin-bottom: 30px;
+}
+
+header h1 {
+  font-size: 32px;
+  margin-bottom: 10px;
+}
+
+main {
+  display: grid;
+  grid-template-columns: 1fr 2fr;
+  gap: 25px;
+}
+
+.welcome,
+.task-section {
+  background: white;
+  padding: 30px;
+  border-radius: 18px;
+  box-shadow: 0 5px 20px #0000000d;
+}
+
+h2 {
+  margin-bottom: 15px;
+  color: #6758e8;
+}
+
+@media (max-width: 650px) {
+  .app {
+    padding: 15px;
+  }
+
+  main {
+    grid-template-columns: 1fr;
+  }
+}
+
+.progress-bar {
+  background: #eee;
+  height: 12px;
+  border-radius: 10px;
+  margin-top: 15px;
+  overflow: hidden;
+}
+
+.task-input,
+.form-grid input,
+.form-grid select,
+.task-section select {
+  width: 100%;
+  padding: 12px;
+  margin-top: 8px;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  font-size: 14px;
+}
+
+.form-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 15px;
+  margin: 18px 0;
+}
+
+.form-grid label {
+  font-size: 14px;
+  font-weight: bold;
+}
+
+.add-button {
+  background: #6758e8;
+  color: white;
+  border: none;
+  padding: 13px 25px;
+  border-radius: 9px;
+  cursor: pointer;
+}
+
+.task-card {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  background: #f7f6ff;
+  padding: 15px;
+  margin-top: 12px;
+  border-radius: 10px;
+}
+
+.task-info {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.task-info small {
+  color: #777;
+}
+
+.task-card button {
+  border: none;
+  background: transparent;
+  cursor: pointer;
+}
+
+@media (max-width: 500px) {
+  .form-grid {
+    grid-template-columns: 1fr;
+  }
+}
+.filter-section {
+  background: #f7f6ff;
+  padding: 18px;
+  border-radius: 12px;
+  margin: 20px 0;
+  display: grid;
+  gap: 10px;
+}
+
+.filter-section label {
+  font-size: 13px;
+  font-weight: bold;
+}
+
+.filter-section select,
+.filter-section input {
+  width: 100%;
+  padding: 11px;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+}
+
+.filter-section button {
+  padding: 11px;
+  background: #6758e8;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+}
+.summary-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 15px;
+  margin-bottom: 20px;
+}
+
+.summary-card {
+  background: white;
+  padding: 22px;
+  border-radius: 15px;
+  box-shadow: 0 5px 20px #0000000d;
+}
+
+.summary-card h3 {
+  font-size: 14px;
+  color: #777;
+  margin-bottom: 12px;
+}
+
+.summary-card h2 {
+  font-size: 28px;
+  margin: 0;
+}
+
+@media (max-width: 650px) {
+  .summary-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
